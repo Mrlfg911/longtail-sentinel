@@ -1,0 +1,12 @@
+{
+  "min_liquidity_usd": 25000,
+  "max_top10_pct": 60,
+  "max_single_holder_pct": 25,
+  "max_supply_mismatch_pct": 1.0,
+  "max_top10_mismatch_pp": 15.0,
+  "min_holder_count": 300,
+  "reject_live_mint_authority": true,
+  "reject_live_freeze_authority": true,
+  "watch_liquidity_ratio": 0.05,
+  "max_pool_concentration_pct": 90
+}
